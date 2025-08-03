@@ -1,0 +1,54 @@
+#root {
+  max-width: 1280px;
+  min-width: 100%;
+}
+
+.barContainer {
+  height: 500px;
+  width: 90%;
+  padding: 10px;
+  position: relative;
+  margin: auto;
+  /* background-color: black; */
+}
+
+.barStatsContainer {
+  display: flex;
+  height: 100%;
+  gap: 30px;
+  width: 100%;
+  align-items: flex-end;
+  border: 1px solid red;
+  border-right-width: 0;
+  border-top-width: 0;
+}
+
+.bar {
+  flex: 1;
+  background-color: beige;
+  position: relative;
+}
+
+.bar:hover .tooltip {
+  opacity: 1;
+}
+
+.tooltip {
+  display: block;
+  position: absolute;
+  top: -50px;
+  opacity: 0;
+}
+
+.x-axis {
+  position: absolute;
+
+  left: 50%;
+}
+
+.y-axis {
+  position: absolute;
+  top: 50%;
+  left: 0;
+  transform: translateX(-50%) translateY(-50%) rotate(90deg);
+}
